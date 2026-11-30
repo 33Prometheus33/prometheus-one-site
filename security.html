@@ -1,0 +1,41 @@
+<!doctype html><html lang=en><head><title>Prometheus One — Security</title><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>
+<style>:root{color-scheme:light dark;--bg:#f6f3ee;--fg:#1f2328;--mut:#5c626b;--acc:#2f6f5e;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#16181b;--fg:#eceef0;--mut:#a3a9b1;--acc:#7cc4ad;--card:#202328}}
+body{font:17px/1.6 -apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:0 auto;padding:28px 20px 48px;color:var(--fg);background:var(--bg)}
+a{color:var(--acc)}h1{font-size:34px;line-height:1.15;margin:.3em 0}h2{margin-top:1.6em}
+.badge{display:inline-block;background:#fdf1d8;color:#5a3c00;padding:4px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.card{background:var(--card);border-radius:14px;padding:14px 18px;margin:12px 0}.mut{color:var(--mut);font-size:15px}
+nav{font-size:15px;margin-bottom:18px}nav a{margin-right:14px}footer{margin-top:40px;font-size:14px;color:var(--mut)}</style></head><body><nav><a href='index.html'>Home</a><a href='privacy.html'>Privacy</a><a href='security.html'>Security</a></nav>
+<span class=badge>In development · test version</span>
+<h1>Security overview</h1>
+<p>This page describes only protections that are built and covered by automated tests today. It will be updated
+as the product changes.</p>
+<h2>Email access</h2>
+<ul>
+<li>Read-only permissions only (Microsoft Mail.Read; Gmail read-only; Yahoo read). Mailbox commands that could
+change email are blocked in code.</li>
+<li>Sign-in uses each provider's official sign-in page. Prometheus One never sees your email password.</li>
+<li>Network requests are limited to the email providers' own addresses, over HTTPS.</li>
+</ul>
+<h2>Your data</h2>
+<ul>
+<li>Stored encrypted on the device in your home; the key is protected by your password.</li>
+<li>Passwords are stored only as scrypt hashes. Repeated wrong passwords lock the account temporarily.</li>
+<li>Deleting your account destroys the encryption key.</li>
+</ul>
+<h2>Protection against fake and malicious emails</h2>
+<ul>
+<li>Uses the sender checks (SPF, DKIM, DMARC) already performed by your email provider. Emails that fail
+are ignored for updates.</li>
+<li>A matching account or order number alone never changes a task. Changes from text messages, forwarded email
+or a different sender are shown as a one-tap question instead.</li>
+<li>Hidden text and instructions aimed at AI systems are removed or flagged, and can't trigger actions.</li>
+<li>Look-alike web addresses and common scam patterns are flagged.</li>
+<li>Program, script and macro attachments are never opened.</li>
+</ul>
+<h2>Limits</h2>
+<p>Automated tests cover the attacks we know about. They don't prove the system is secure. Prometheus One has
+not yet had an independent security review; one is planned before public launch.</p>
+<h2>Reporting a problem</h2>
+<p>Please report security issues to <a href='mailto:CONTACT_EMAIL'>CONTACT_EMAIL</a>.</p>
+<footer>Prometheus One is in development by Prometheus Holdings. Not yet available to the public.<br>Contact: <a href='mailto:CONTACT_EMAIL'>CONTACT_EMAIL</a> · © 2026 Prometheus Holdings</footer></body></html>

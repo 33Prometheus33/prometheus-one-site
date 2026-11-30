@@ -1,0 +1,38 @@
+<!doctype html><html lang=en><head><title>Prometheus One — by Prometheus Holdings</title><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>
+<style>:root{color-scheme:light dark;--bg:#f6f3ee;--fg:#1f2328;--mut:#5c626b;--acc:#2f6f5e;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#16181b;--fg:#eceef0;--mut:#a3a9b1;--acc:#7cc4ad;--card:#202328}}
+body{font:17px/1.6 -apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:0 auto;padding:28px 20px 48px;color:var(--fg);background:var(--bg)}
+a{color:var(--acc)}h1{font-size:34px;line-height:1.15;margin:.3em 0}h2{margin-top:1.6em}
+.badge{display:inline-block;background:#fdf1d8;color:#5a3c00;padding:4px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.card{background:var(--card);border-radius:14px;padding:14px 18px;margin:12px 0}.mut{color:var(--mut);font-size:15px}
+nav{font-size:15px;margin-bottom:18px}nav a{margin-right:14px}footer{margin-top:40px;font-size:14px;color:var(--mut)}</style></head><body><nav><a href='index.html'>Home</a><a href='privacy.html'>Privacy</a><a href='security.html'>Security</a></nav>
+<span class=badge>In development · private testing</span>
+<h1>Prometheus One</h1>
+<p><b>The application does the work. You live your life.</b></p>
+<p>Prometheus One is a household organizer being developed by Prometheus Holdings. It reads the email you choose
+to connect, with read-only permission, and turns it into one short daily checklist: bills, appointments,
+package deliveries, subscriptions, renewals and deadlines. There is nothing to set up and no chatbot to talk to.</p>
+<h2>What it does today (in testing)</h2>
+<div class=card><ul>
+<li>Finds bills, appointments, deliveries, subscriptions and deadlines in email and builds a checklist.</li>
+<li>Combines duplicate reminders about the same thing into one task.</li>
+<li>Marks a task done when the same company confirms it (for example a payment receipt) and the email passes the
+email provider's sender checks. Anything less certain is shown as a one-tap “Is this right?” question.</li>
+<li>Links every task to the email it came from, so you can check it yourself.</li>
+<li>Flags likely scam and look-alike emails. No filter catches everything.</li>
+</ul></div>
+<h2>How it is built</h2>
+<ul>
+<li><b>Read-only.</b> It asks your email provider only for permission to read. It can't send, delete, move or
+mark email as read.</li>
+<li><b>Processed at home.</b> In testing, everything runs on a small computer in the home. Your email isn't sent
+to Prometheus Holdings' servers.</li>
+<li><b>Encrypted storage.</b> Saved data is encrypted with a key protected by your password.</li>
+<li><b>Delete anytime.</b> Disconnect a mailbox or erase everything in one step.</li>
+<li><b>No ads and no selling data.</b></li>
+</ul>
+<h2>Status</h2>
+<p>Prometheus One is not available yet. It is being tested with test accounts and sample data. There is no phone
+app yet. Outlook support is being tested first, followed by Gmail and Yahoo Mail.</p>
+<p class=mut>Details: <a href='privacy.html'>privacy policy</a> and <a href='security.html'>security overview</a>.</p>
+<footer>Prometheus One is in development by Prometheus Holdings. Not yet available to the public.<br>Contact: <a href='mailto:CONTACT_EMAIL'>CONTACT_EMAIL</a> · © 2026 Prometheus Holdings</footer></body></html>
